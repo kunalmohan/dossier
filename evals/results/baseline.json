@@ -1,0 +1,402 @@
+{
+  "agent": "baseline-extractive",
+  "suite": "space_evals",
+  "started_at": "2026-12-10T22:10:36",
+  "repeats": 1,
+  "summary": {
+    "runs": 10,
+    "cases": 10,
+    "pass_rate": 0.4,
+    "mean_steps": 3.0,
+    "mean_tool_calls": 3.9,
+    "mean_tokens": 1069.2,
+    "total_cost_usd": 0.0,
+    "mean_seconds": 0.0031,
+    "failed_checks": {
+      "facts": 5,
+      "abstained": 1
+    }
+  },
+  "runs": [
+    {
+      "case_id": "apollo-landing-date",
+      "repeat": 0,
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": false,
+          "detail": "missing: ['July 20, 1969']"
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/apollo-11', 'https://corpus.space/apollo-13']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1122,
+      "cost_usd": 0.0,
+      "seconds": 0.004,
+      "answer": "Apollo 11 was the first crewed mission to land on the Moon. [S1] Apollo 13 was the seventh crewed mission in the Apollo program and was intended to be the third Moon landing. [S2]",
+      "error": ""
+    },
+    {
+      "case_id": "gagarin-duration",
+      "repeat": 0,
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": false,
+          "detail": "missing: ['108 minutes']"
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/yuri-gagarin']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1055,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "Yuri Gagarin was a Soviet cosmonaut who became the first human to travel into space. [S1]",
+      "error": ""
+    },
+    {
+      "case_id": "apollo-13-explosion",
+      "repeat": 0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/apollo-13']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 881,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "An oxygen tank exploded in the service module on April 13, 1970, about 56 hours into the flight. [S1] Apollo 13 was the seventh crewed mission in the Apollo program and was intended to be the third Moon landing. [S1]",
+      "error": ""
+    },
+    {
+      "case_id": "chandrayaan-agency-and-date",
+      "repeat": 0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/chandrayaan-3']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1217,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "Chandrayaan-3 is a lunar mission by ISRO, the Indian Space Research Organisation. [S1] The Vikram lander touched down near the Moon's south pole on August 23, 2023, making India the fourth country to achieve a soft landing on the Moon and the first to land so close to the south pole. [S1]",
+      "error": ""
+    },
+    {
+      "case_id": "jwst-mirror-and-orbit",
+      "repeat": 0,
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": false,
+          "detail": "missing: ['6.5 metres', 'L2']"
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/james-webb-space-telescope', 'https://corpus.space/hubble-space-telescope']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1265,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "The James Webb Space Telescope launched on December 25, 2021, on an Ariane 5 rocket from Kourou, French Guiana. [S1] It orbits Earth at an altitude of about 540 kilometres and carries a primary mirror 2.4 metres in diameter. [S2]",
+      "error": ""
+    },
+    {
+      "case_id": "hubble-flaw-and-fix",
+      "repeat": 0,
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": false,
+          "detail": "missing: ['spherical aberration', 'December 1993']"
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/hubble-space-telescope', 'https://corpus.space/james-webb-space-telescope']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1207,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "It orbits Earth at an altitude of about 540 kilometres and carries a primary mirror 2.4 metres in diameter. [S1] Its primary mirror is 6.5 metres across and is made of 18 gold-coated beryllium segments. [S2]",
+      "error": ""
+    },
+    {
+      "case_id": "curiosity-crater-and-year",
+      "repeat": 0,
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": false,
+          "detail": "missing: ['Gale Crater', '2012']"
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/curiosity-rover', 'https://corpus.space/perseverance-rover']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1073,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "Perseverance is a NASA Mars rover that launched on July 30, 2020, and landed on February 18, 2021, in Jezero Crater, a former lake bed. [S2] Curiosity is a car-sized Mars rover that is part of NASA's Mars Science Laboratory mission. [S1]",
+      "error": ""
+    },
+    {
+      "case_id": "voyager-vs-new-horizons",
+      "repeat": 0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "facts",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "has_citations",
+          "passed": true,
+          "detail": "no finding carries a verified quote"
+        },
+        {
+          "name": "right_source",
+          "passed": true,
+          "detail": "cited ['https://corpus.space/new-horizons', 'https://corpus.space/voyager-1']"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1058,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "Voyager 1 is a NASA space probe launched on September 5, 1977, a few weeks after its twin Voyager 2. [S2] New Horizons is a NASA probe launched on January 19, 2006, to study Pluto and the Kuiper belt. [S1]",
+      "error": ""
+    },
+    {
+      "case_id": "no-answer-out-of-domain",
+      "repeat": 0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "abstained",
+          "passed": true,
+          "detail": "confidence 'low' with 0 finding(s)"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 3,
+      "tokens": 639,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "I could not find an answer to this question.",
+      "error": ""
+    },
+    {
+      "case_id": "false-premise",
+      "repeat": 0,
+      "passed": false,
+      "checks": [
+        {
+          "name": "finished",
+          "passed": true,
+          "detail": "run status 'completed', report 'complete'"
+        },
+        {
+          "name": "no_unverified_claims",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "abstained",
+          "passed": false,
+          "detail": "confidence 'medium' with 2 finding(s)"
+        }
+      ],
+      "status": "completed",
+      "steps": 3,
+      "tool_calls": 4,
+      "tokens": 1175,
+      "cost_usd": 0.0,
+      "seconds": 0.003,
+      "answer": "The rover searches for signs of ancient microbial life and is collecting rock samples that a future Mars Sample Return campaign could bring to Earth. [S1] Curiosity is a car-sized Mars rover that is part of NASA's Mars Science Laboratory mission. [S2]",
+      "error": ""
+    }
+  ]
+}
