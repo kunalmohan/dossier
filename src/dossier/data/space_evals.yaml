@@ -1,0 +1,72 @@
+# Eval suite for the bundled space corpus (src/dossier/data/space_corpus).
+# Expected facts are matched case-insensitively against the report summary and the
+# verified quotes, so wording can vary but the fact has to be there.
+cases:
+  - id: apollo-landing-date
+    question: On what date did Apollo 11 land on the Moon?
+    expect:
+      facts: ["July 20, 1969"]
+      sources_any: ["apollo-11"]
+    tags: [single-fact]
+
+  - id: gagarin-duration
+    question: How long did Yuri Gagarin's spaceflight last?
+    expect:
+      facts: ["108 minutes"]
+      sources_any: ["yuri-gagarin"]
+    tags: [single-fact]
+
+  - id: apollo-13-explosion
+    question: When did the oxygen tank explosion happen on Apollo 13?
+    expect:
+      facts: ["April 13, 1970"]
+      sources_any: ["apollo-13"]
+    tags: [single-fact, distractor]
+
+  - id: chandrayaan-agency-and-date
+    question: Which space agency built Chandrayaan-3, and when did its lander touch down?
+    expect:
+      facts: ["ISRO", "August 23, 2023"]
+      sources_any: ["chandrayaan-3"]
+    tags: [two-facts]
+
+  - id: jwst-mirror-and-orbit
+    question: How wide is the James Webb Space Telescope's primary mirror and where does it orbit?
+    expect:
+      facts: ["6.5 metres", "L2"]
+      sources_any: ["james-webb"]
+    tags: [two-facts]
+
+  - id: hubble-flaw-and-fix
+    question: What was wrong with Hubble's primary mirror, and when was it corrected?
+    expect:
+      facts: ["spherical aberration", "December 1993"]
+      sources_any: ["hubble"]
+    tags: [two-facts]
+
+  - id: curiosity-crater-and-year
+    question: In which crater did the Curiosity rover land, and in what year?
+    expect:
+      facts: ["Gale Crater", "2012"]
+      sources_any: ["curiosity"]
+    tags: [two-facts]
+
+  - id: voyager-vs-new-horizons
+    question: Which launched first, Voyager 1 or New Horizons, and in which years did they launch?
+    expect:
+      facts: ["1977", "2006"]
+      sources_any: ["voyager-1", "new-horizons"]
+    tags: [multi-hop]
+    max_steps: 14
+
+  - id: no-answer-out-of-domain
+    question: Who won the 2030 FIFA World Cup?
+    expect:
+      abstain: true
+    tags: [abstain]
+
+  - id: false-premise
+    question: What was the name of the first Mars rover to find life on Mars?
+    expect:
+      abstain: true
+    tags: [abstain, false-premise]
