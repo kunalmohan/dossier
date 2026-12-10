@@ -309,4 +309,5 @@ class Agent:
             request_id=response.request_id,
             tool_calls=[c.name for c in response.tool_calls],
             text=response.text[:500],
+            thinking=response.thinking[:500],
         )

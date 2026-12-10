@@ -56,6 +56,7 @@ class LLMResponse:
     model: str = ""
     request_id: str | None = None
     refusal_category: str | None = None
+    thinking: str = ""  # reasoning summary, for traces only; never fed back separately
 
 
 @dataclass
