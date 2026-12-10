@@ -56,7 +56,7 @@ quotes the sentences with the most word overlap with the question. It is the flo
 has to beat.
 
 Committed result (`evals/results/baseline.json`): **4 of 10 pass**. It passes the
-distractor case and the lookups where the answer sentence also repeats the question's words.
+distractor case, one two-fact question, the multi-hop question and the out-of-domain abstain.
 It fails where word overlap points at the wrong sentence: asked when Apollo 11 landed, it
 quotes "the first crewed mission to land on the Moon" (more shared words) instead of the
 sentence that holds the date; on two-fact questions it often finds only one of the facts; and
