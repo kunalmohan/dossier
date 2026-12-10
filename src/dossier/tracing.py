@@ -9,6 +9,7 @@ outcome. Events are kept in memory and, when a directory is given, appended to
 from __future__ import annotations
 
 import json
+import threading
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -42,6 +43,7 @@ class Tracer:
         self._start = clock()
         self.events: list[Event] = []
         self._listeners = listeners or []
+        self._lock = threading.Lock()  # tools run in parallel threads and all emit
         self._file = None
         self.started_at = datetime.now(UTC).replace(tzinfo=None).isoformat(timespec="seconds")
         if path is not None:
@@ -49,13 +51,14 @@ class Tracer:
             self._file = path.open("a", encoding="utf-8")
 
     def emit(self, type_: str, **data: Any) -> Event:
-        event = Event(len(self.events) + 1, self._clock() - self._start, type_, data)
-        self.events.append(event)
-        if self._file is not None:
-            self._file.write(event.to_json() + "\n")
-            self._file.flush()
-        for listener in self._listeners:
-            listener(event)
+        with self._lock:
+            event = Event(len(self.events) + 1, self._clock() - self._start, type_, data)
+            self.events.append(event)
+            if self._file is not None:
+                self._file.write(event.to_json() + "\n")
+                self._file.flush()
+            for listener in self._listeners:
+                listener(event)
         return event
 
     def of_type(self, type_: str) -> list[Event]:

@@ -30,3 +30,14 @@ def test_listeners_receive_events():
     tracer = Tracer(listeners=[lambda e: seen.append(e.type)])
     tracer.emit("x")
     assert seen == ["x"]
+
+
+def test_concurrent_emits_keep_unique_ordered_sequence_numbers(tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+
+    tracer = Tracer(tmp_path / "trace.jsonl")
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        list(pool.map(lambda i: tracer.emit("tick", i=i), range(400)))
+    tracer.close()
+    seqs = [e["seq"] for e in load_trace(tmp_path / "trace.jsonl")]
+    assert seqs == list(range(1, 401))
