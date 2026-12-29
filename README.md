@@ -48,7 +48,7 @@ Research agents fail in predictable ways. This project is built around not doing
 Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone <this repo> && cd research-agent
+git clone https://github.com/kunalmohan/dossier.git && cd dossier
 make install
 
 # Offline: deterministic baseline over a bundled corpus. No key, no network.
