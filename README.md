@@ -9,6 +9,10 @@ The point of the project is the harness: the loop, tool layer, limits, tracing a
 around the model. It is written directly on the Anthropic Messages API (no agent
 framework) so every decision is visible and testable.
 
+![Terminal output of dossier demo](docs/img/dossier-demo.png)
+
+*Output of `dossier demo`, which runs offline. The 'model' is a deterministic baseline, not an LLM; the harness (tools, budgets, tracing, citation checks) is the real one.*
+
 ```text
 $ dossier demo        # output condensed
 model #1  17 in · 60 out · $0.0000 · 0.0s
